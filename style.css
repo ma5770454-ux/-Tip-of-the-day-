@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf9 100%);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+header h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 2.2rem;
+}
+
+header p {
+  text-align: center;
+  color: #7f8c8d;
+  margin-bottom: 30px;
+}
+
+.tip-box {
+  background: #f8f9ff;
+  border: 2px dashed #3498db;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 20px 0;
+  font-size: 1.3rem;
+  text-align: center;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.tip-box:hover {
+  background: #eef5ff;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: bold;
+}
+
+#newTipBtn {
+  background: #3498db;
+  color: white;
+}
+
+#newTipBtn:hover {
+  background: #2980b9;
+}
+
+#addTipBtn {
+  background: #2ecc71;
+  color: white;
+}
+
+#addTipBtn:hover {
+  background: #27ae60;
+}
+
+.best-tips h2 {
+  text-align: center;
+  margin: 30px 0 15px;
+  color: #2c3e50;
+}
+
+.best-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.best-tips li {
+  background: #f1f8ff;
+  margin: 8px 0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+  font-size: 1.05rem;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #95a5a6;
+  font-size: 0.9rem;
+}
